@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #0d0d0f;
+}
+
+body {
+  @apply bg-black text-neutral-100 font-sans antialiased;
+}
+
+.gradient-gold {
+  background: linear-gradient(135deg,#c9a227,#7a5c09);
+}
